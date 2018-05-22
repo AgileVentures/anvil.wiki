@@ -1,6 +1,6 @@
 ## Questions we want to ask:
 - When you go to the agileventures website what are you looking for?
-- Can you show us who you get there?
+- Can you show us how you get there?
 - What do you like better of this page you are visiting now? Why?
 - What don't you like? Why?
 
