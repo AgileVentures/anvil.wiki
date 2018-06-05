@@ -16,3 +16,9 @@
 
      c. What would you like to see in this page that is not there and why?
 
+## After the interviews, the highlights:
+- Users do not generaly use the website
+- Use more the website when starting
+- Use Slack to get the information about events
+- Calendar has to much events that eventualy never start
+- Generaly people like the calendar view better
