@@ -10,7 +10,7 @@
 
   1. Go to the calendar page.
 
-     a. What do you link in this page and why?
+     a. What do you like in this page and why?
 
      b. What do you do not like and why?
 
