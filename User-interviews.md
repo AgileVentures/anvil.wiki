@@ -1,4 +1,11 @@
+In this page you will be able to find the basis of the user interviews we did for the Anvil project
+* [Initial User Interviews](#initial-user-interviews)
+* [First prototype of the calendar](#first-prototype-of-the-calendar)
+
+---
+
 # Initial user interviews
+
 ## Questions we want to ask:
 - When you go to the agileventures website what are you looking for?
 - Can you show us how you get there?
@@ -23,6 +30,8 @@
 - Use Slack to get the information about events
 - Calendar has to much events that eventualy never start
 - Generaly people like the calendar view better
+
+---
 
 # First prototype of the calendar:
 
