@@ -1,3 +1,4 @@
+# Initial user interviews
 ## Questions we want to ask:
 - When you go to the agileventures website what are you looking for?
 - Can you show us how you get there?
@@ -22,3 +23,15 @@
 - Use Slack to get the information about events
 - Calendar has to much events that eventualy never start
 - Generaly people like the calendar view better
+
+# First prototype of the calendar:
+
+[Prototype URL](https://www.figma.com/proto/BbROLBCNjJ3DAdmbQv4HhJGw/Declutter-the-calendar%3F-PROTOTYPE?node-id=1%3A2&scaling=min-zoom)
+
+Questions:
+ - What do you like in this page and why?
+ - What don't you like in this page and why?
+ - What are you missing on the page?
+ - What do the colors represent?
+ - How can you get more information about an event?
+ - How do you feel about the disposition of information in the calendar?
